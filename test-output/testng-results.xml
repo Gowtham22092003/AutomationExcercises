@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-07-31T21:21:56 IST" name="Default suite" finished-at="2025-07-31T21:22:24 IST" duration-ms="27337">
+    <groups>
+      <group name="regression">
+        <method signature="ProductTest.ProductTest()[pri:1, instance:TestScripts.ProductTest@6d60fe40]" name="ProductTest" class="TestScripts.ProductTest"/>
+      </group> <!-- regression -->
+    </groups>
+    <test started-at="2025-07-31T21:21:56 IST" name="Default test" finished-at="2025-07-31T21:22:24 IST" duration-ms="27337">
+      <class name="TestScripts.ProductTest">
+        <test-method is-config="true" signature="initReport()[pri:0, instance:TestScripts.ProductTest@6d60fe40]" started-at="2025-07-31T21:21:56 IST" name="initReport" finished-at="2025-07-31T21:21:56 IST" duration-ms="484" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initReport -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:TestScripts.ProductTest@6d60fe40]" started-at="2025-07-31T21:21:56 IST" name="setup" finished-at="2025-07-31T21:22:14 IST" duration-ms="17599" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="ProductTest()[pri:1, instance:TestScripts.ProductTest@6d60fe40]" started-at="2025-07-31T21:22:14 IST" name="ProductTest" finished-at="2025-07-31T21:22:23 IST" duration-ms="8778" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ProductTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestScripts.ProductTest@6d60fe40]" started-at="2025-07-31T21:22:23 IST" name="tearDown" finished-at="2025-07-31T21:22:24 IST" duration-ms="838" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="flushReport()[pri:0, instance:TestScripts.ProductTest@6d60fe40]" started-at="2025-07-31T21:22:24 IST" name="flushReport" finished-at="2025-07-31T21:22:24 IST" duration-ms="693" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- flushReport -->
+      </class> <!-- TestScripts.ProductTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
